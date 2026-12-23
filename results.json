@@ -1,0 +1,7 @@
+{
+  "tasks": 5,
+  "faulty": 9,
+  "caught_visible_only": 7,
+  "caught_with_unseen": 9,
+  "alternatives_accepted": 5
+}
